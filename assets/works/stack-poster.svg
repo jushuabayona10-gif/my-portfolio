@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="l3Title l3Desc">
+  <title id="l3Title">Stack Poster artwork</title>
+  <desc id="l3Desc">A typographic poster with stacked rounded shapes in orange, clay and black on a warm cream background.</desc>
+  <defs>
+    <pattern id="l3Dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.8" fill="#17120e" opacity=".5"/>
+    </pattern>
+    <pattern id="l3Grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M80 0H0v80" fill="none" stroke="#17120e" stroke-width="1" opacity=".12"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="1000" fill="#efe4d2"/>
+  <rect width="800" height="1000" fill="url(#l3Grid)"/>
+
+  <g transform="translate(400 470)">
+    <ellipse cx="10" cy="214" rx="250" ry="40" fill="#17120e" opacity=".16"/>
+    <rect x="-250" y="150" width="500" height="72" rx="36" fill="#17120e"/>
+    <rect x="-224" y="86" width="448" height="72" rx="36" fill="#c9490f"/>
+    <rect x="-198" y="22" width="396" height="72" rx="36" fill="#ff5c1a"/>
+    <rect x="-166" y="-42" width="332" height="72" rx="36" fill="#17120e"/>
+    <rect x="-128" y="-106" width="256" height="72" rx="36" fill="#c9490f"/>
+    <rect x="-76" y="-164" width="152" height="66" rx="33" fill="#ff5c1a"/>
+    <circle cx="0" cy="-232" r="34" fill="#17120e"/>
+    <circle cx="0" cy="-232" r="12" fill="#efe4d2"/>
+  </g>
+
+  <rect x="66" y="66" width="668" height="2" fill="#17120e" opacity=".55"/>
+  <rect x="66" y="932" width="668" height="2" fill="#17120e" opacity=".55"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#17120e">
+    <text x="66" y="112" font-size="13" letter-spacing="5" opacity=".6">POSTER STUDY / 03</text>
+    <text x="66" y="906" font-size="13" letter-spacing="5" opacity=".6">REPETITION · RHYTHM · SHADOW</text>
+  </g>
+
+  <g transform="translate(710 150) rotate(90)">
+    <text font-family="Bricolage Grotesque, ui-sans-serif, system-ui, sans-serif" font-size="86" font-weight="800" letter-spacing="-4" fill="#17120e">STACK</text>
+  </g>
+
+  <rect x="66" y="150" width="150" height="150" fill="url(#l3Dots)" opacity=".55"/>
+  <rect x="618" y="838" width="116" height="62" fill="#ff5c1a"/>
+  <text x="640" y="878" font-family="ui-monospace, monospace" font-size="14" letter-spacing="3" fill="#17120e">2026</text>
+  <text x="66" y="790" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="6" fill="#17120e" opacity=".5">SAMPLE ARTWORK</text>
+</svg>
