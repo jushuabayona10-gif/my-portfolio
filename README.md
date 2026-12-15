@@ -73,11 +73,13 @@ Then visit `http://localhost:8000`.
 
 The site is a static site, so GitHub Pages needs no build step.
 
-**First publication (already done for this copy):**
+**This copy is already published:**
 
-1. Create a public repository named `my-portfolio`.
+1. Repository: `https://github.com/jushuabayona10-gif/my-portfolio` (public).
 2. Pages source: branch `main`, folder `/ (root)`.
-3. The site is served at `https://agflores-hub.github.io/my-portfolio/`.
+3. The site is served at `https://jushuabayona10-gif.github.io/my-portfolio/`.
+
+To publish from a different account or repo name, create the repository, set Pages to branch `main` / root, and push.
 
 **To publish future edits:**
 
